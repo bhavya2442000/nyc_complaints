@@ -1,0 +1,47 @@
+{
+  "model_status": "full eligible training population",
+  "target": "log1p(response_time_hours)",
+  "features": [
+    "agency",
+    "complaint_type",
+    "borough",
+    "location_type",
+    "open_data_channel_type",
+    "created_day_of_week",
+    "created_month",
+    "created_hour",
+    "is_weekend"
+  ],
+  "excluded_partial_period": "2024-07-01 through 2024-07-25",
+  "split": {
+    "train": 4194279,
+    "validation": 277530,
+    "test": 298274
+  },
+  "baseline_validation": {
+    "mae_hours": 395.1327354320054,
+    "median_absolute_error_hours": 8.370833333333332,
+    "rmse_log1p_hours": 2.5187457254080754,
+    "r2_log1p_hours": -0.024198305083722005
+  },
+  "baseline_test": {
+    "mae_hours": 398.20405263467666,
+    "median_absolute_error_hours": 8.35472222222222,
+    "rmse_log1p_hours": 2.524764693337335,
+    "r2_log1p_hours": -0.022825148437282117
+  },
+  "iterations_used": 300,
+  "model_validation": {
+    "mae_hours": 242.7584653904613,
+    "median_absolute_error_hours": 3.3535065710399223,
+    "rmse_log1p_hours": 1.1131189257121523,
+    "r2_log1p_hours": 0.7999684345969559
+  },
+  "model_test": {
+    "mae_hours": 258.68255909064,
+    "median_absolute_error_hours": 3.675240816439005,
+    "rmse_log1p_hours": 1.1497792490083707,
+    "r2_log1p_hours": 0.7878766322382529
+  },
+  "runtime_minutes": 1.2406700332959493
+}

@@ -1,0 +1,29 @@
+# Local Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Large source dataset (recreated with the acquisition script)
+data/processed/
+
+# Spark execution markers/checksums and dated API snapshots
+data/output/summary_tables/
+data/output/milestone3_tables/api_population_snapshot.json
+
+# Temporary PDF extraction/rendering files
+tmp/
+
+# Local notebook with large embedded execution logs
+a.ipynb
+
+# Course source documents are retained locally, not published with code
+*.pdf
+
+# Fitted model binaries and verbose training logs
+better-models/models/
+
+# Tool/editor caches
+.ipynb_checkpoints/
+.pytest_cache/

@@ -1,0 +1,31 @@
+{
+  "split": {
+    "train_sample": 400000,
+    "validation": 277530,
+    "test": 298274
+  },
+  "baseline_validation": {
+    "mae_hours": 395.55293934878875,
+    "median_absolute_error_hours": 11.518194443696116,
+    "rmse_log1p_hours": 2.4907380204162153,
+    "r2_log1p_hours": -0.0015473825375813544
+  },
+  "baseline_test": {
+    "mae_hours": 398.6878122407433,
+    "median_absolute_error_hours": 11.504583332585003,
+    "rmse_log1p_hours": 2.497981992214249,
+    "r2_log1p_hours": -0.0012399904578881404
+  },
+  "model_validation": {
+    "mae_hours": 244.9332201343321,
+    "median_absolute_error_hours": 3.2674889725502654,
+    "rmse_log1p_hours": 1.0968938465685047,
+    "r2_log1p_hours": 0.8057573473930439
+  },
+  "model_test": {
+    "mae_hours": 262.5332001643054,
+    "median_absolute_error_hours": 3.4981338676914158,
+    "rmse_log1p_hours": 1.1539065128075392,
+    "r2_log1p_hours": 0.786351016896911
+  }
+}

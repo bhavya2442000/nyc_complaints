@@ -1,0 +1,17 @@
+{
+  "target": "log1p(response_time_hours)",
+  "iterations": 140,
+  "depth": 7,
+  "learning_rate": 0.12,
+  "loss_function": "RMSE",
+  "eval_metric": "RMSE",
+  "l2_leaf_reg": 5.0,
+  "random_strength": 0.5,
+  "max_ctr_complexity": 1,
+  "border_count": 64,
+  "rsm": 0.8,
+  "od_type": "Iter",
+  "od_wait": 30,
+  "random_seed": 6430,
+  "thread_count": -1
+}

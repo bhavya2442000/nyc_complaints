@@ -1,0 +1,27 @@
+{
+  "audit_date": "2026-07-16",
+  "rows": 5000000,
+  "columns": 34,
+  "parquet_files": 100,
+  "compressed_bytes": 349225226,
+  "distinct_unique_keys": 5000000,
+  "duplicate_rows_by_unique_key": 0,
+  "created_date_min": "2023-01-01 00:00:00",
+  "created_date_max": "2024-07-25 14:21:23",
+  "closed_date_min": "2023-01-01 00:13:57",
+  "closed_date_max": "2026-06-16 14:50:43",
+  "response_time_hours": {
+    "minimum": 0.0,
+    "q1": 0.7908333333333334,
+    "median": 7.616666666666666,
+    "q3": 96.06944444444444,
+    "p95": 1896.5926388888884,
+    "p99": 10038.07692777777,
+    "p999": 18201.567779444445,
+    "maximum": 30013.64277777778,
+    "iqr_upper_fence": 238.9873611111111,
+    "above_iqr_upper_fence": 851246,
+    "above_365_days": 64572,
+    "negative": 0
+  }
+}

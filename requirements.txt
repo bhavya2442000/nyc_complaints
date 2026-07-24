@@ -1,0 +1,8 @@
+requests
+pandas
+pyarrow
+pyspark
+tqdm
+matplotlib
+seaborn
+scikit-learn
